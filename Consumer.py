@@ -13,8 +13,8 @@ FULL_UPDATE = {"team": "TEST-2 updated", "wins": 5, "losses": 2}
 ONE = {"wins": 6}
 
 tests = [
-    (1,  "GET /<resource>",                 "GET",    "",      None,        200),        "POST",   "",      FULL,        201),
-    (5,  "POST all required fields", 
+    (1,  "GET /<resource>",                 "GET",    "",      None,        200),
+    (5,  "POST all required fields",        "POST",   "",      FULL,        201),
     (2,  "GET /<resource>/<valid id>",      "GET",    "/{id}", None,        200),
     (3,  "GET /<resource>/9999",            "GET",    "/9999", None,        404),
     (4,  "GET /<resource>/abc",             "GET",    "/abc",  None,        [404, 400]),
